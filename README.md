@@ -1,5 +1,4 @@
 # Online-Examination-and-Quiz-Management-System-in-C
-# Online Examination and Quiz Management System
 
 ## 1. Problem Statement
 
